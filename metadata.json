@@ -1,0 +1,6 @@
+{
+  "name": "Online PDF Editor Tool",
+  "description": "A professional, lightweight, and fully responsive PDF editing tool compatible with shared hosting, featuring merging, splitting, watermarking, signatures, page rotation, and compression.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
